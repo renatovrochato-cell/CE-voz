@@ -4,7 +4,7 @@
      demorar mais de 8 s, serve-se a cópia guardada.
    - bibliotecas (.js, .json): a cópia guardada; se não houver, a rede.
    Cada versão tem a sua cache; ao ativar, as caches de versões anteriores desta pasta saem. */
-const VERSAO='v2026.12.23-FIX656';
+const VERSAO='v2026.12.24-FIX657';
 const PREFIXO='app-'+new URL('./',self.location).pathname.replace(/\W+/g,'')+'-';
 const CACHE=PREFIXO+VERSAO;
 const PAGINAS=['./','index.html','revisao.html','planta-interativa.html','recuperar.html','resgate-fotos.html','limpar-cache.html'];
