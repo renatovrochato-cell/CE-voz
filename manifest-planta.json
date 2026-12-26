@@ -1,6 +1,6 @@
 {
   "id": "/CE-voz/?app=planta",
-  "name": "CE Voz — Planta",
+  "name": "Planta",
   "short_name": "Planta",
   "start_url": "./planta-interativa.html?app=planta",
   "scope": "./planta-interativa.html",

@@ -1,9 +1,3 @@
-/* Service worker da app (FIX634, auditoria FIX631 n.º 7 e 16).
-   Renato, 13/12/2026: rede primeiro para as páginas, para não voltar a versão presa; a cache só serve sem rede.
-   - páginas (.html e a pasta): rede, sem cache do navegador; a resposta fica guardada. Sem rede, ou a rede a
-     demorar mais de 8 s, serve-se a cópia guardada.
-   - bibliotecas (.js, .json): a cópia guardada; se não houver, a rede.
-   Cada versão tem a sua cache; ao ativar, as caches de versões anteriores desta pasta saem. */
 const VERSAO='v2026.12.24-FIX659';
 const PREFIXO='app-'+new URL('./',self.location).pathname.replace(/\W+/g,'')+'-';
 const CACHE=PREFIXO+VERSAO;
@@ -30,7 +24,7 @@ async function redePrimeiro(req){
   }catch(e){}
   const g=await c.match(chave(req.url),{ignoreSearch:true})||await caches.match(chave(req.url),{ignoreSearch:true});
   if(g) return g;
-  return rede;   // sem cópia guardada: espera-se pela rede
+  return rede;
 }
 async function cacheprimeiro(req){
   const g=await caches.match(chave(req.url),{ignoreSearch:true}); if(g) return g;

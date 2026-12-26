@@ -1,7 +1,7 @@
 {
   "id": "/CE-voz/?app=ce-voz",
-  "name": "CE Voz — Levantamento",
-  "short_name": "CE Voz",
+  "name": "Levantamento",
+  "short_name": "Levantamento",
   "start_url": "./index.html?app=ce-voz",
   "scope": "./",
   "display": "fullscreen",
