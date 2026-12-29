@@ -1,4 +1,4 @@
-const VERSAO='v2026.12.28-FIX664';
+const VERSAO='v2026.12.29-FIX665';
 const PREFIXO='app-'+new URL('./',self.location).pathname.replace(/\W+/g,'')+'-';
 const CACHE=PREFIXO+VERSAO;
 const PAGINAS=['./','index.html','revisao.html','planta-interativa.html','recuperar.html','resgate-fotos.html','limpar-cache.html'];
